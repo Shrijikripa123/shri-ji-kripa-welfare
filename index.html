@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shri Ji Kripa Welfare Society — supporting education, cleaner communities, people in need and injured animals in Kaman, Deeg, Rajasthan.">
+<title>Shri Ji Kripa Welfare Society | Helping Hands, Better Communities</title>
+<style>
+:root{--green:#176b4b;--green2:#0e5038;--gold:#f2b544;--ink:#1d2b25;--muted:#63736b;--cream:#fbfaf5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #142d2010}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--green);line-height:1.15}
+.logo{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-size:23px}
+.brand small{display:block;color:var(--muted);font-weight:600;font-size:11px;letter-spacing:1px;margin-top:4px}
+nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-size:14px;font-weight:700;color:#40534a}nav a:hover{color:var(--green)}
+.btn{display:inline-flex;justify-content:center;align-items:center;text-decoration:none;border:0;border-radius:9px;padding:13px 20px;font-weight:800;cursor:pointer;background:var(--gold);color:#2c281d}
+.btn.green{background:var(--green);color:#fff}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
+.hero{background:linear-gradient(115deg,#0e5038ed,#176b4be8),radial-gradient(circle at 85% 15%,#f2b544 0,transparent 30%);color:#fff;padding:86px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.eyebrow{color:#f8d58d;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.08;margin:14px 0 20px;letter-spacing:-1.5px}
+.hero p{font-size:18px;color:#e4eee8;max-width:610px;margin:0 0 28px}
+.hero-card{background:#ffffff14;border:1px solid #ffffff38;border-radius:22px;padding:30px;text-align:center;backdrop-filter:blur(4px)}
+.hero-symbol{font-size:75px;line-height:1.2}.hero-card strong{display:block;font-size:22px;margin-top:8px}.hero-card span{color:#d7e8de;font-size:14px}
+.stats{display:flex;gap:35px;margin-top:35px}.stat b{display:block;font-size:23px;color:#f8d58d}.stat span{font-size:12px;color:#dce9e1}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{color:var(--green)}h2{font-size:clamp(29px,4vw,40px);line-height:1.15;margin:10px 0 12px;color:#193c2d}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid #e9eee9;border-radius:16px;padding:25px;box-shadow:0 8px 28px #1b39220a}.card .ico{width:52px;height:52px;border-radius:14px;background:#eaf4ed;display:grid;place-items:center;font-size:26px}.card h3{margin:17px 0 7px;font-size:19px;color:#214b37}.card p{margin:0;color:var(--muted);font-size:14px}
+.about{background:#eef4ee}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--green);color:#fff;border-radius:20px;padding:34px}.about-panel .big{font-size:52px;font-weight:900;color:#f8d58d;line-height:1}.about-panel p{color:#e0eee5}.check{display:flex;gap:10px;margin:13px 0;color:#eaf5ed}.check b{color:#f8d58d}
+.donate{background:linear-gradient(135deg,#123f2e,#176b4b);color:#fff}.donate-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.donate h2{color:#fff}.donate p{color:#dcebe2}.donate-box{background:#fff;color:var(--ink);border-radius:18px;padding:27px;box-shadow:0 12px 40px #0002}.donate-box h3{margin:0 0 5px;color:#214b37}.donate-box p{color:var(--muted);font-size:13px;margin:0 0 18px}.amounts{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:15px}.amount{padding:11px;border:1px solid #d7e3da;border-radius:8px;background:#f8fbf8;font-weight:800;color:#28523c;cursor:pointer}.amount.active{background:#e6f2e9;border:2px solid var(--green);padding:10px}.field-label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}.field{width:100%;padding:12px;border:1px solid #d7e0d9;border-radius:8px;font-size:16px}.upi{background:#f2f6f2;border-radius:9px;padding:12px;margin:14px 0;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.upi strong{color:var(--green);overflow-wrap:anywhere}.copy{border:0;background:#dcebe0;color:#17583d;border-radius:7px;padding:8px 11px;font-weight:800;cursor:pointer}.pay{width:100%;font-size:16px}.note{font-size:11px!important;color:#718078!important;margin-top:12px!important}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-item{background:#fff;border:1px solid #e7ece7;padding:23px;border-radius:13px}.contact-item b{display:block;color:var(--green);margin-bottom:5px}.contact-item span{color:var(--muted)}
+footer{background:#102f23;color:#d9e6de;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff}.foot small{color:#b8cabe}
+@media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;box-shadow:0 8px 15px #0001}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:65px 0}.hero-grid,.about-grid,.donate-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:420px}.stats{gap:20px}.cards{grid-template-columns:1fr}.about-grid,.donate-grid{gap:28px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">श्री</span><span>SHRI JI KRIPA<small>WELFARE SOCIETY</small></span></a>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#work">Our Work</a><a href="#donate">Donate</a><a href="#contact">Contact</a></nav>
+    <a class="btn green" href="#donate">Donate Now</a>
+    <button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Serving with compassion since 2022</div>
+   <h1>Small acts of kindness.<br>Big changes in lives.</h1>
+   <p>Shri Ji Kripa Welfare Society works to support people in need, encourage education, keep our communities clean and care for injured animals.</p>
+   <a class="btn" href="#donate">Support Our Mission</a>
+   <div class="stats"><div class="stat"><b>2022</b><span>Started our journey</span></div><div class="stat"><b>5</b><span>Areas of social work</span></div><div class="stat"><b>₹100</b><span>Minimum donation</span></div></div>
+  </div>
+  <div class="hero-card"><div class="hero-symbol">🤝</div><strong>Together, we can help.</strong><span>Your kindness can bring hope to someone today.</span></div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap about-grid">
+  <div><div class="eyebrow">Who we are</div><h2>Working for a kinder, cleaner and more caring society.</h2><p>Established in 2022, Shri Ji Kripa Welfare Society is based in Kaman, District Deeg, Rajasthan. Our aim is to contribute to the community through education, social support, cleanliness initiatives and care for animals.</p><p>We believe every helpful action matters. With community participation and support, we want to make a positive difference where it is needed most.</p></div>
+  <div class="about-panel"><div class="big">Since 2022</div><h3>Our purpose</h3><p>To serve people and animals with compassion, dignity and responsibility.</p><div class="check"><b>✓</b> Support those who need a helping hand</div><div class="check"><b>✓</b> Encourage education and awareness</div><div class="check"><b>✓</b> Promote a clean and healthy community</div></div>
+ </div>
+</section>
+<section id="work">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Our areas of work</h2><p>We aim to serve our community through practical, compassionate social initiatives.</p></div>
+  <div class="cards">
+   <article class="card"><div class="ico">📚</div><h3>Education for All</h3><p>Supporting children and people from economically weaker communities in accessing education and learning opportunities.</p></article>
+   <article class="card"><div class="ico">🧹</div><h3>Community Cleanliness</h3><p>Encouraging cleanliness, responsible waste disposal and awareness for a healthier neighbourhood.</p></article>
+   <article class="card"><div class="ico">❤️</div><h3>Helping People in Need</h3><p>Offering support to poor and vulnerable people, based on available resources and community needs.</p></article>
+   <article class="card"><div class="ico">🐾</div><h3>Care for Injured Animals</h3><p>Helping injured animals access care and assistance, and encouraging kindness towards all living beings.</p></article>
+   <article class="card"><div class="ico">🌱</div><h3>Other Social Work</h3><p>Taking part in other community welfare activities and initiatives that benefit society.</p></article>
+   <article class="card"><div class="ico">🤝</div><h3>Community Participation</h3><p>Bringing people together to contribute time, effort and support for meaningful local causes.</p></article>
+  </div>
+ </div>
+</section>
+<section class="donate" id="donate">
+ <div class="wrap donate-grid">
+  <div><div class="eyebrow">Be a reason for someone's smile</div><h2>Your small donation can make a difference.</h2><p>Contribute to our social welfare efforts. Donations start from ₹100. Every contribution is voluntary and can help support community initiatives.</p><p><strong>Minimum donation: ₹100</strong></p></div>
+  <div class="donate-box">
+   <h3>Make a donation</h3><p>Choose an amount or enter your own (minimum ₹100).</p>
+   <div class="amounts"><button class="amount active" data-amount="100">₹100</button><button class="amount" data-amount="200">₹200</button><button class="amount" data-amount="500">₹500</button></div>
+   <label class="field-label" for="amount">Donation amount (₹)</label><input class="field" id="amount" type="number" min="100" step="1" value="100" inputmode="numeric">
+   <div class="upi"><span>UPI ID<br><strong id="upiid">prashant.joshi23@ybl</strong></span><button class="copy" type="button" onclick="copyUpi()">Copy UPI ID</button></div>
+   <a class="btn green pay" id="payBtn" href="upi://pay?pa=prashant.joshi23%40ybl&amp;pn=Shri%20Ji%20Kripa%20Welfare%20Society&amp;am=100&amp;cu=INR&amp;tn=Donation">Pay ₹100 via UPI</a>
+   <p class="note">Your UPI app will open to complete payment. Please verify the UPI ID and recipient name in your payment app before approving. This website does not collect or store payment details.</p>
+   <p class="note" id="message" role="status"></p>
+  </div>
+ </div>
+</section>
+<section id="contact">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Connect with our society</h2><p>For information about our work or ways to contribute, please reach out through the address below.</p></div>
+  <div class="contact-grid">
+   <div class="contact-item"><b>📍 Address</b><span>Kaman, District Deeg, Rajasthan – 321022, India</span></div>
+   <div class="contact-item"><b>🗓️ Established</b><span>2022</span></div>
+   <div class="contact-item"><b>💳 UPI Donations</b><span>prashant.joshi23@ybl</span></div>
+   <div class="contact-item"><b>🌿 Our commitment</b><span>Education, cleanliness, community support and animal welfare.</span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><div><strong>SHRI JI KRIPA WELFARE SOCIETY</strong><br><small>Serving with compassion since 2022 · Kaman, Deeg, Rajasthan</small></div><small>© <span id="year"></span> Shri Ji Kripa Welfare Society. All rights reserved.</small></div></footer>
+<script>
+const amountInput=document.getElementById('amount');
+const payBtn=document.getElementById('payBtn');
+const message=document.getElementById('message');
+function updatePayment(){
+ const raw=Number(amountInput.value);
+ const valid=Number.isFinite(raw)&&Number.isInteger(raw)&&raw>=100;
+ document.querySelectorAll('.amount').forEach(b=>b.classList.toggle('active',Number(b.dataset.amount)===raw));
+ if(!valid){payBtn.removeAttribute('href');payBtn.style.opacity='.55';payBtn.textContent='Enter at least ₹100';message.textContent='Please enter a whole-number amount of ₹100 or more.';return;}
+ payBtn.style.opacity='1';payBtn.href='upi://pay?pa=prashant.joshi23%40ybl&pn=Shri%20Ji%20Kripa%20Welfare%20Society&am='+raw+'&cu=INR&tn=Donation';
+ payBtn.textContent='Pay ₹'+raw+' via UPI';message.textContent='';
+}
+document.querySelectorAll('.amount').forEach(b=>b.addEventListener('click',()=>{amountInput.value=b.dataset.amount;updatePayment()}));
+amountInput.addEventListener('input',updatePayment);
+function copyUpi(){
+ const upi='prashant.joshi23@ybl';
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(upi).then(()=>message.textContent='UPI ID copied.').catch(()=>message.textContent='Please copy the UPI ID: '+upi);}
+ else{message.textContent='UPI ID: '+upi;}
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
